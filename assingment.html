@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Full Stack Development Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --primary-color: #4e73df;
+            --secondary-color: #6f42c1;
+            --dark-color: #343a40;
+            --light-color: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--primary-color);
+        }
+        
+        .tech-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .code-example {
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            padding: 15px;
+            font-family: 'Courier New', monospace;
+            margin: 15px 0;
+        }
+        
+        .diagram-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .interactive-demo {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+        }
+        
+        .stack-diagram {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .stack-layer {
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .before-after {
+            display: flex;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .before-after div {
+            flex: 1;
+            min-width: 300px;
+            padding: 15px;
+            border-radius: 5px;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .form-feedback {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">My FSD Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fullstack">Full Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#css">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#bootstrap">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#javascript">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-primary text-white py-5" style="margin-top: 56px;">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h1 class="display-4 fw-bold">Full Stack Development Portfolio</h1>
+                    <p class="lead">Demonstrating my skills in HTML, CSS, Bootstrap, JavaScript and Full Stack concepts</p>
+                    <a href="#fullstack" class="btn btn-light btn-lg mt-3">Explore My Work</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full Stack Development Section -->
+    <section id="fullstack" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">1. What is Full Stack Development?</h2>
+            
+            <div class="row mb-5">
+                <div class="col-md-6">
+                    <p class="lead">Full Stack Development refers to the end-to-end practice of building web applications, encompassing both the frontend (client-side) and backend (server-side), including database interactions.</p>
+                    
+                    <div class="card tech-card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Frontend Development</h5>
+                            <p class="card-text">The part of the application users interact with directly. Built with HTML, CSS, JavaScript and frameworks like React, Vue, or Angular.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card tech-card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Backend Development</h5>
+                            <p class="card-text">The server-side logic that powers the application behind the scenes. Built with languages like JavaScript (Node.js), Python, PHP, Java, etc.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card tech-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Database Development</h5>
+                            <p class="card-text">The storage, retrieval, and management of application data. Uses systems like MongoDB, MySQL, PostgreSQL, Redis, etc.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="diagram-container">
+                        <h4 class="text-center mb-4">Full Stack Architecture</h4>
+                        <div class="stack-diagram">
+                            <div class="stack-layer bg-primary">Client (Browser)</div>
+                            <div class="stack-layer bg-success">Frontend (HTML, CSS, JS)</div>
+                            <div class="stack-layer bg-info">Backend (Server, Application Logic)</div>
+                            <div class="stack-layer bg-warning">Database (Data Storage)</div>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <h5>Popular Full Stack Frameworks:</h5>
+                            <ul class="list-group">
+                                <li class="list-group-item">MERN Stack (MongoDB, Express.js, React, Node.js)</li>
+                                <li class="list-group-item">MEAN Stack (MongoDB, Express.js, Angular, Node.js)</li>
+                                <li class="list-group-item">LAMP Stack (Linux, Apache, MySQL, PHP)</li>
+                                <li class="list-group-item">Django Stack (Django, Python, SQLite/PostgreSQL)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="interactive-demo">
+                <h4 class="mb-4">MERN Stack Interactive Diagram</h4>
+                <div class="row text-center">
+                    <div class="col-md-3 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>MongoDB</h5>
+                                <p>NoSQL document database</p>
+                                <button class="btn btn-sm btn-outline-primary" onclick="showDetails('mongodb')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>Express.js</h5>
+                                <p>Web application framework</p>
+                                <button class="btn btn-sm btn-outline-primary" onclick="showDetails('express')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>React</h5>
+                                <p>Frontend JavaScript library</p>
+                                <button class="btn btn-sm btn-outline-primary" onclick="showDetails('react')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>Node.js</h5>
+                                <p>JavaScript runtime environment</p>
+                                <button class="btn btn-sm btn-outline-primary" onclick="showDetails('node')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tech-details" class="mt-4 p-3 bg-light rounded" style="display: none;">
+                    <h5 id="detail-title"></h5>
+                    <p id="detail-content"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HTML Section -->
+    <section id="html">
+        <div class="container">
+            <h2 class="section-title">2. HTML (HyperText Markup Language)</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Introduction to HTML</h4>
+                    <p>HTML is the standard markup language for creating web pages. It describes the structure of a web page and consists of a series of elements that tell the browser how to display content.</p>
+                    
+                    <h5 class="mt-4">Basic HTML Structure:</h5>
+                    <div class="code-example">
+                        &lt;!DOCTYPE html&gt;<br>
+                        &lt;html&gt;<br>
+                        &lt;head&gt;<br>
+                        &nbsp;&nbsp;&lt;title&gt;Page Title&lt;/title&gt;<br>
+                        &lt;/head&gt;<br>
+                        &lt;body&gt;<br>
+                        &nbsp;&nbsp;&lt;h1&gt;My First Heading&lt;/h1&gt;<br>
+                        &nbsp;&nbsp;&lt;p&gt;My first paragraph.&lt;/p&gt;<br>
+                        &lt;/body&gt;<br>
+                        &lt;/html&gt;
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4>HTML Sections & Semantic Elements</h4>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>&lt;header&gt;</h5>
+                            <p>Represents introductory content, typically a group of introductory or navigational aids.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card mt-3">
+                        <div class="card-body">
+                            <h5>&lt;main&gt;</h5>
+                            <p>Specifies the main content of a document.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card mt-3">
+                        <div class="card-body">
+                            <h5>&lt;footer&gt;</h5>
+                            <p>Represents a footer for its nearest sectioning content or sectioning root element.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-12">
+                    <h4>Common HTML Tags</h4>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Tag</th>
+                                    <th>Description</th>
+                                    <th>Example</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>&lt;a&gt;</td>
+                                    <td>Defines a hyperlink</td>
+                                    <td>&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;img&gt;</td>
+                                    <td>Defines an image</td>
+                                    <td>&lt;img src="image.jpg" alt="Description"&gt;</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</td>
+                                    <td>Def unordered/ordered lists and list items</td>
+                                    <td>&lt;ul&gt;&lt;li&gt;Item 1&lt;/li&gt;&lt;/ul&gt;</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;table&gt;</td>
+                                    <td>Defines a table</td>
+                                    <td>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Data&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;form&gt;</td>
+                                    <td>Defines an HTML form for user input</td>
+                                    <td>&lt;form action="/submit" method="post"&gt;...&lt;/form&gt;</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;div&gt;</td>
+                                    <td>Defines a division or section</td>
+                                    <td>&lt;div class="container"&gt;Content&lt;/div&gt;</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="interactive-demo mt-5">
+                <h4>HTML in Action: Sample Form</h4>
+                <form>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Your name">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Your email">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="3" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSS Section -->
+    <section id="css" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">3. CSS (Cascading Style Sheets)</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>What is CSS?</h4>
+                    <p>CSS is used to define styles for your web pages, including the design, layout and variations in display for different devices and screen sizes.</p>
+                    
+                    <h5 class="mt-4">Ways to Implement CSS:</h5>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Inline CSS</h5>
+                            <p>Using the style attribute inside HTML elements</p>
+                            <div class="code-example">
+                                &lt;p style="color: blue;"&gt;This is a blue text.&lt;/p&gt;
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Internal CSS</h5>
+                            <p>Using &lt;style&gt; element in the &lt;head&gt; section</p>
+                            <div class="code-example">
+                                &lt;style&gt;<br>
+                                &nbsp;&nbsp;body { background-color: #f0f0f0; }<br>
+                                &lt;/style&gt;
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>External CSS</h5>
+                            <p>Using an external .css file linked via &lt;link&gt; element</p>
+                            <div class="code-example">
+                                &lt;link rel="stylesheet" href="styles.css"&gt;
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4>CSS Selectors</h4>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Element Selector</h5>
+                            <div class="code-example">
+                                p {<br>
+                                &nbsp;&nbsp;color: red;<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Class Selector</h5>
+                            <div class="code-example">
+                                .highlight {<br>
+                                &nbsp;&nbsp;background-color: yellow;<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>ID Selector</h5>
+                            <div class="code-example">
+                                #header {<br>
+                                &nbsp;&nbsp;font-size: 24px;<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="before-after mt-5">
+                <div>
+                    <h5 class="text-center">Before CSS</h5>
+                    <div class="p-3 border rounded">
+                        <h6>Welcome to my website</h6>
+                        <p>This is a paragraph of text on my website.</p>
+                        <p>Here is another paragraph with <a href="#">a link</a>.</p>
+                        <button>Click Me</button>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="text-center">After CSS</h5>
+                    <div class="p-3 border rounded" style="background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white;">
+                        <h6 style="font-family: 'Arial Black', sans-serif; border-bottom: 2px solid white; padding-bottom: 10px;">Welcome to my website</h6>
+                        <p style="font-size: 18px; line-height: 1.6;">This is a paragraph of text on my website.</p>
+                        <p style="font-size: 18px;">Here is another paragraph with <a href="#" style="color: #ffeb3b; text-decoration: none;">a link</a>.</p>
+                        <button style="background-color: #ffeb3b; color: #333; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold; cursor: pointer;">Click Me</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="interactive-demo mt-5">
+                <h4>CSS Flexbox Demo</h4>
+                <div class="d-flex justify-content-around flex-wrap p-3 bg-dark text-white rounded">
+                    <div class="p-3 m-2 bg-primary rounded">Flex Item 1</div>
+                    <div class="p-3 m-2 bg-success rounded">Flex Item 2</div>
+                    <div class="p-3 m-2 bg-danger rounded">Flex Item 3</div>
+                    <div class="p-3 m-2 bg-warning rounded">Flex Item 4</div>
+                </div>
+                
+                <div class="mt-4">
+                    <h5>Try It Yourself:</h5>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="flexJustify" id="flexStart" value="start" checked onclick="changeFlexJustify('start')">
+                        <label class="form-check-label" for="flexStart">Flex-Start</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="flexJustify" id="flexCenter" value="center" onclick="changeFlexJustify('center')">
+                        <label class="form-check-label" for="flexCenter">Center</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="flexJustify" id="flexEnd" value="end" onclick="changeFlexJustify('end')">
+                        <label class="form-check-label" for="flexEnd">Flex-End</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="flexJustify" id="flexBetween" value="between" onclick="changeFlexJustify('between')">
+                        <label class="form-check-label" for="flexBetween">Space-Between</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="flexJustify" id="flexAround" value="around" onclick="changeFlexJustify('around')">
+                        <label class="form-check-label" for="flexAround">Space-Around</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Section -->
+    <section id="bootstrap">
+        <div class="container">
+            <h2 class="section-title">4. Bootstrap Framework</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Introduction to Bootstrap</h4>
+                    <p>Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS and JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.</p>
+                    
+                    <h5 class="mt-4">Key Features:</h5>
+                    <ul>
+                        <li>Responsive grid system</li>
+                        <li>Prebuilt components</li>
+                        <li>Powerful plugins built on jQuery</li>
+                        <li>Extensive utility classes</li>
+                        <li>Customizable with Sass variables</li>
+                    </ul>
+                    
+                    <h5 class="mt-4">Including Bootstrap via CDN:</h5>
+                    <div class="code-example">
+                        &lt;!-- CSS --&gt;<br>
+                        &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"&gt;<br>
+                        <br>
+                        &lt;!-- JavaScript --&gt;<br>
+                        &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4>Bootstrap Grid System</h4>
+                    <p>The Bootstrap grid system allows up to 12 columns across the page. It uses a series of containers, rows, and columns to layout and align content.</p>
+                    
+                    <div class="code-example">
+                        &lt;div class="container"&gt;<br>
+                        &nbsp;&nbsp;&lt;div class="row"&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="col-md-4"&gt;Column 1&lt;/div&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="col-md-4"&gt;Column 2&lt;/div&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="col-md-4"&gt;Column 3&lt;/div&gt;<br>
+                        &nbsp;&nbsp;&lt;/div&gt;<br>
+                        &lt;/div&gt;
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h5>Grid Example:</h5>
+                        <div class="container border p-3">
+                            <div class="row text-center">
+                                <div class="col-md-4 p-3 bg-primary text-white">.col-md-4</div>
+                                <div class="col-md-4 p-3 bg-success text-white">.col-md-4</div>
+                                <div class="col-md-4 p-3 bg-info text-white">.col-md-4</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-12">
+                    <h4>Bootstrap Components</h4>
+                    
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Buttons</h5>
+                                    <button type="button" class="btn btn-primary m-1">Primary</button>
+                                    <button type="button" class="btn btn-secondary m-1">Secondary</button>
+                                    <button type="button" class="btn btn-success m-1">Success</button>
+                                    <button type="button" class="btn btn-danger m-1">Danger</button>
+                                    <button type="button" class="btn btn-warning m-1">Warning</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Cards</h5>
+                                    <div class="card" style="width: 100%;">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Card title</h5>
+                                            <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+                                            <p class="card-text">Some quick example text to build on the card title.</p>
+                                            <a href="#" class="card-link">Card link</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Alerts</h5>
+                                    <div class="alert alert-primary" role="alert">Primary alert</div>
+                                    <div class="alert alert-success" role="alert">Success alert</div>
+                                    <div class="alert alert-danger" role="alert">Danger alert</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="interactive-demo mt-4">
+                <h4>Bootstrap Form Example</h4>
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label for="inputFirstName" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="inputFirstName">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputLastName" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="inputLastName">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="inputEmail">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputPhone" class="form-label">Phone</label>
+                        <input type="tel" class="form-control" id="inputPhone">
+                    </div>
+                    <div class="col-12">
+                        <label for="inputAddress" class="form-label">Address</label>
+                        <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputCity" class="form-label">City</label>
+                        <input type="text" class="form-control" id="inputCity">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="inputState" class="form-label">State</label>
+                        <select id="inputState" class="form-select">
+                            <option selected>Choose...</option>
+                            <option>England</option>
+                            <option>Scotland</option>
+                            <option>Wales</option>
+                            <option>Northern Ireland</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <label for="inputZip" class="form-label">Zip</label>
+                        <input type="text" class="form-control" id="inputZip">
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="gridCheck">
+                            <label class="form-check-label" for="gridCheck">Agree to terms</label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="reset" class="btn btn-outline-secondary ms-2">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript Section -->
+    <section id="javascript" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">5. JavaScript</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Introduction to JavaScript</h4>
+                    <p>JavaScript is a programming language that enables interactive web pages. It is an essential part of web applications and is supported by all modern web browsers.</p>
+                    
+                    <h5 class="mt-4">Why JavaScript is Essential:</h5>
+                    <ul>
+                        <li>Adds interactivity to websites</li>
+                        <li>Handles user events like clicks and form submissions</li>
+                        <li>Can manipulate HTML content and CSS styles</li>
+                        <li>Can validate user input</li>
+                        <li>Can fetch data from servers (AJAX)</li>
+                    </ul>
+                    
+                    <h5 class="mt-4">JavaScript Basics:</h5>
+                    <div class="code-example">
+                        // Variables<br>
+                        let message = "Hello, World!";<br>
+                        const pi = 3.14159;<br>
+                        var count = 0;<br><br>
+                        
+                        // Functions<br>
+                        function greet(name) {<br>
+                        &nbsp;&nbsp;return "Hello, " + name + "!";<br>
+                        }<br><br>
+                        
+                        // Conditionals<br>
+                        if (count > 10) {<br>
+                        &nbsp;&nbsp;console.log("Count is greater than 10");<br>
+                        } else {<br>
+                        &nbsp;&nbsp;console.log("Count is 10 or less");<br>
+                        }<br><br>
+                        
+                        // Loops<br>
+                        for (let i = 0; i < 5; i++) {<br>
+                        &nbsp;&nbsp;console.log("Iteration: " + i);<br>
+                        }
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4>DOM Manipulation</h4>
+                    <p>The Document Object Model (DOM) is a programming interface for HTML and XML documents. It represents the page structure so that programs can change the document structure, style, and content.</p>
+                    
+                    <h5 class="mt-4">Common DOM Methods:</h5>
+                    <div class="code-example">
+                        // Get element by ID<br>
+                        document.getElementById("myElement");<br><br>
+                        
+                        // Get elements by class name<br>
+                        document.getElementsByClassName("myClass");<br><br>
+                        
+                        // Query selector<br>
+                        document.querySelector("#myId .myClass");<br><br>
+                        
+                        // Create new element<br>
+                        let newDiv = document.createElement("div");<br><br>
+                        
+                        // Change content<br>
+                        element.innerHTML = "New content";<br>
+                        element.textContent = "New text content";<br><br>
+                        
+                        // Change style<br>
+                        element.style.color = "blue";<br>
+                        element.style.backgroundColor = "#f0f0f0";
+                    </div>
+                    
+                    <h5 class="mt-4">Event Handling:</h5>
+                    <div class="code-example">
+                        // Using onclick attribute in HTML<br>
+                        &lt;button onclick="myFunction()"&gt;Click me&lt;/button&gt;<br><br>
+                        
+                        // Using addEventListener in JavaScript<br>
+                        document.getElementById("myButton").addEventListener("click", function() {<br>
+                        &nbsp;&nbsp;alert("Button clicked!");<br>
+                        });
+                    </div>
+                </div>
+            </div>
+            
+            <div class="interactive-demo mt-5">
+                <h4>JavaScript Interactive Examples</h4>
+                
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">DOM Manipulation</h5>
+                                <p id="demo-text">This text will change when you click the button.</p>
+                                <button class="btn btn-primary" onclick="changeText()">Change Text</button>
+                                <button class="btn btn-secondary ms-2" onclick="resetText()">Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Counter</h5>
+                                <h2 id="counter-value">0</h2>
+                                <button class="btn btn-success" onclick="incrementCounter()">Increment</button>
+                                <button class="btn btn-danger ms-2" onclick="decrementCounter()">Decrement</button>
+                                <button class="btn btn-secondary ms-2" onclick="resetCounter()">Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-4">
+                    <div class="col-md-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Form Validation</h5>
+                                <form onsubmit="return validateForm()">
+                                    <div class="mb-3">
+                                        <label for="user-email" class="form-label">Email address</label>
+                                        <input type="email" class="form-control" id="user-email" aria-describedby="emailHelp">
+                                        <div id="email-feedback" class="form-feedback text-danger"></div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="user-password" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="user-password">
+                                        <div id="password-feedback" class="form-feedback text-danger"></div>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Submit</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h5>Full Stack Development Portfolio</h5>
+                    <p>This portfolio demonstrates my understanding of key web development technologies.</p>
+                    <p>Hosted on University of Salford Webspace</p>
+                    <p>&copy; 2025 - All Rights Reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Full Stack Section - Technology Details
+        function showDetails(tech) {
+            const detailBox = document.getElementById('tech-details');
+            const title = document.getElementById('detail-title');
+            const content = document.getElementById('detail-content');
+            
+            detailBox.style.display = 'block';
+            
+            switch(tech) {
+                case 'mongodb':
+                    title.textContent = 'MongoDB';
+                    content.textContent = 'MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.';
+                    break;
+                case 'express':
+                    title.textContent = 'Express.js';
+                    content.textContent = 'Express.js is a back end web application framework for Node.js. It is designed for building web applications and APIs. It is the standard server framework for Node.js.';
+                    break;
+                case 'react':
+                    title.textContent = 'React';
+                    content.textContent = 'React is a free and open-source front-end JavaScript library for building user interfaces based on UI components. It is maintained by Meta and a community of individual developers and companies.';
+                    break;
+                case 'node':
+                    title.textContent = 'Node.js';
+                    content.textContent = 'Node.js is an open-source, cross-platform, back-end JavaScript runtime environment that runs on the V8 engine and executes JavaScript code outside a web browser.';
+                    break;
+            }
+        }
+        
+        // CSS Section - Flexbox Demo
+        function changeFlexJustify(value) {
+            const flexContainer = document.querySelector('.d-flex');
+            
+            switch(value) {
+                case 'start':
+                    flexContainer.style.justifyContent = 'flex-start';
+                    break;
+                case 'center':
+                    flexContainer.style.justifyContent = 'center';
+                    break;
+                case 'end':
+                    flexContainer.style.justifyContent = 'flex-end';
+                    break;
+                case 'between':
+                    flexContainer.style.justifyContent = 'space-between';
+                    break;
+                case 'around':
+                    flexContainer.style.justifyContent = 'space-around';
+                    break;
+            }
+        }
+        
+        // JavaScript Section - DOM Manipulation
+        function changeText() {
+            document.getElementById('demo-text').textContent = 'The text has been changed using JavaScript!';
+            document.getElementById('demo-text').style.color = 'red';
+        }
+        
+        function resetText() {
+            document.getElementById('demo-text').textContent = 'This text will change when you click the button.';
+            document.getElementById('demo-text').style.color = 'inherit';
+        }
+        
+        // JavaScript Section - Counter
+        let counter = 0;
+        
+        function incrementCounter() {
+            counter++;
+            document.getElementById('counter-value').textContent = counter;
+        }
+        
+        function decrementCounter() {
+            counter--;
+            document.getElementById('counter-value').textContent = counter;
+        }
+        
+        function resetCounter() {
+            counter = 0;
+            document.getElementById('counter-value').textContent = counter;
+        }
+        
+        // JavaScript Section - Form Validation
+        function validateForm() {
+            const email = document.getElementById('user-email').value;
+            const password = document.getElementById('user-password').value;
+            const emailFeedback = document.getElementById('email-feedback');
+            const passwordFeedback = document.getElementById('password-feedback');
+            let isValid = true;
+            
+            // Reset feedback
+            emailFeedback.style.display = 'none';
+            passwordFeedback.style.display = 'none';
+            
+            // Validate email
+            if (!email) {
+                emailFeedback.textContent = 'Email is required';
+                emailFeedback.style.display = 'block';
+                isValid = false;
+            } else if (!/\S+@\S+\.\S+/.test(email)) {
+                emailFeedback.textContent = 'Email is invalid';
+                emailFeedback.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Validate password
+            if (!password) {
+                passwordFeedback.textContent = 'Password is required';
+                passwordFeedback.style.display = 'block';
+                isValid = false;
+            } else if (password.length < 6) {
+                passwordFeedback.textContent = 'Password must be at least 6 characters';
+                passwordFeedback.style.display = 'block';
+                isValid = false;
+            }
+            
+            if (isValid) {
+                alert('Form submitted successfully!');
+                return true;
+            } else {
+                return false;
+            }
+        }
+    </script>
+</body>
+</html>
